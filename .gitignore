@@ -208,7 +208,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variables file #
-.env
 # .env.test
 # .env.production
 
@@ -345,7 +344,6 @@ Desktop.ini
 storybook-static/
 
 ### VisualStudioCode ###
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -464,3 +462,7 @@ $RECYCLE.BIN/
 #package-lock.json
 
 # End of https://www.toptal.com/developers/gitignore/api/storybookjs,windows,macos,webstorm+all,visualstudiocode,openframeworks+visualstudio,intellij+all,git,yarn,node
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
